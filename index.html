@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="card">
+    <h2>自己紹介</h2>
+    <p>
+        こんにちは。
+        ITエンジニアを目指して学習しています。
+    </p>
+    <p>
+        現在はpythonとJavaを中心に学習し、
+        HTMLとCSSを使ったwebサイト作成にも取り組んでいます。
+    </p>
+
+    <p>
+        これまでにPythonを使った株価分析プログラムを制作しました。
+        今後はデータベースやwebアプリ開発の技術も習得し、
+        自分でサービスを開発できるエンジニアを目指しています。
+    </p>
+</div>
+
+<div class="card-container">
+    <div class="card">
+        <h2>学習中のプログラミング言語</h2>
+
+<div class="skill-container">
+
+<div class="skill">
+    <h3>Python</h3>
+    <p>株価分析・データ処理</p>
+    <span class="status">基礎学習済み</span>
+</div>
+
+<div class="skill">
+    <h3>Java</h3>
+    <p>基本文法・プログラム作成</p>
+    <span class="status">学習中</span>
+</div>
+
+<div class="skill">
+    <h3>HTML / CSS</h3>
+    <p>Webサイトの構築・デザイン</p>
+    <span class="status">制作中</span>
+</div>
+</div>
+
+    </div>
+
+
+<div class="card">
+    <h2>制作実績</h2>
+
+    <div class="project">
+        <h3>株価分析プログラム</h3>
+
+        <p>
+            Pythonを使用して株価データを取得し、
+            移動平均線や出来高をもとに分析するプログラムです。
+        </p>
+
+        <h4>主な機能</h4>
+        <ul>
+            <li>株価データの取得</li>
+            <li>5日・25日移動平均線の計算</li>
+            <li>出来高と平均出来高の比較</li>
+            <li>条件に応じた分析結果の表示</li>
+        </ul>
+
+        <p>使用技術：Python / yfinance</p>
+    </div>
+</div>
+</div>
+
+ <h2>将来の目標</h2>
+    <p>プログラミング技術を身につけ、自分でWebアプリを開発できるエンジニアを目指しています。</p>
+
+<h2>学習状況</h2>
+<p>PythonとJavaを学習しています。</p>
+<p>1日の学習時間：6時間</p>
+
+<div class="card">
+    <h2>学習状況の変更</h2>
+
+    <p>Pythonの現在の学習状況：</p>
+
+    <p id="status">学習中</p>
+
+    <button id="changeButton">
+        学習状況を変更する
+    </button>
+</div>
+
+
+<div class="card">
+    <h2>株価入力ツール</h2>
+
+    <div class="form-grid">
+
+        <div class="form-group">
+            <label for="stockName">銘柄名</label>
+            <input id="stockName" type="text">
+        </div>
+
+        <div class="form-group">
+            <label for="stockPrice">株価（円）</label>
+            <input id="stockPrice" type="number">
+        </div>
+
+    </div>
+
+    <button id="checkStock">株価を表示</button>
+
+    <p id="result"></p>
+</div>
+
+
+
+<div class="card">
+    <h2>投資金額計算ツール</h2>
+
+    <div class="form-grid">
+
+        <div class="form-group">
+            <label for="investmentPrice">株価（円）</label>
+            <input id="investmentPrice" type="number">
+        </div>
+
+        <div class="form-group">
+            <label for="stockQuantity">保有株数（株）</label>
+            <input id="stockQuantity" type="number">
+        </div>
+
+    </div>
+
+    <button id="calculateButton">投資金額を計算</button>
+
+    <p id="investmentResult"></p>
+</div>
+
+
+<div class="card">
+    <h2>企業規模・流動性分析ツール</h2>
+
+    <div class="form-grid">
+
+        <div class="form-group">
+            <label for="companyName">企業名</label>
+            <input id="companyName" type="text">
+        </div>
+
+        <div class="form-group">
+            <label for="marketCap">時価総額（億円）</label>
+            <input id="marketCap" type="number">
+        </div>
+
+        <div class="form-group">
+            <label for="floatRatio">浮動株比率（%）</label>
+            <input id="floatRatio" type="number">
+        </div>
+
+        <div class="form-group">
+            <label for="averageTradingValue">1日平均売買代金（億円）</label>
+            <input id="averageTradingValue" type="number">
+        </div>
+
+    </div>
+
+    <button id="analyzeButton">企業分析する</button>
+
+    <p id="analysisResult"></p>
+</div>
+
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
